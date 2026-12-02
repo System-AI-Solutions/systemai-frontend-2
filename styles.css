@@ -1279,8 +1279,15 @@ a {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-4);
-    min-height: 380px;
     transition: all var(--transition-base);
+}
+
+/* The tall card is for the four-across desktop row only. In the two-across
+   tablet grid it left each card half empty. */
+@media (min-width: 1025px) {
+    .process-card {
+        min-height: 380px;
+    }
 }
 
 .process-card:hover {
