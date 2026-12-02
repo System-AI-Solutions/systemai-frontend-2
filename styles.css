@@ -1607,8 +1607,12 @@ a {
 
 @media (min-width: 769px) {
     .footer-content {
-        flex-direction: row;
-        justify-content: space-between;
+        /* Three grid columns keep the links centred without absolute positioning,
+           which let the copyright line run into "Terms of Service" near 1024px */
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        column-gap: var(--spacing-6);
         text-align: left;
         padding: 0 var(--spacing-12);
     }
@@ -1643,9 +1647,7 @@ a {
 
 @media (min-width: 769px) {
     .footer-links {
-        position: absolute;
-        left: 50%;
-        transform: translateX(-50%);
+        flex-wrap: nowrap;
         gap: var(--spacing-8);
     }
 }
@@ -1670,7 +1672,7 @@ a {
 
 @media (min-width: 769px) {
     .copyright {
-        white-space: nowrap;
+        justify-self: end;
         text-align: right;
     }
 }
