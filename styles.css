@@ -2422,6 +2422,10 @@ a {
 
     .hero-cta {
         width: auto;
+        /* Stack and left-align at every phone and tablet width: between 481px and
+           768px the row layout centred the button under a left-aligned headline */
+        flex-direction: column;
+        justify-content: flex-start;
         align-items: flex-start;
         gap: clamp(10px, 2.8vw, 16px);
     }
