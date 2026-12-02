@@ -1681,6 +1681,7 @@ a {
     .copyright {
         justify-self: end;
         text-align: right;
+        text-wrap: balance;
     }
 }
 
