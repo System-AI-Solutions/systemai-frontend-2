@@ -2606,3 +2606,33 @@ a {
         line-height: 1.45;
     }
 }
+
+/* ===== Touch targets (review 2 Dec 2026) ===== */
+/* Phone and tablet controls get a 48px minimum hit area. */
+@media (max-width: 991px) {
+    .menu-btn {
+        min-width: 48px;
+        min-height: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero-cta .btn-arrow,
+    .cta-section .btn-arrow,
+    .social-connect-copy .btn-arrow,
+    .btn-back {
+        min-height: 48px;
+    }
+
+    .social-connect-links {
+        gap: 0;
+    }
+
+    .social-connect-links a,
+    .footer-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+    }
+}
