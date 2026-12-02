@@ -2562,8 +2562,13 @@ a {
     .stats-description {
         font-size: clamp(1.05rem, 4.1vw, 1.35rem);
         line-height: 1.35;
-        max-width: 26ch;
         margin-bottom: 0;
+    }
+
+    /* The 26ch measure is for the intro paragraph only. Unscoped, it also
+       squeezed the text inside service, process and case study cards. */
+    .stats-content .stats-description {
+        max-width: 26ch;
     }
 
     .stats-image {
