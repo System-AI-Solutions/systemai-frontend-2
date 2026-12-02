@@ -7,7 +7,7 @@
     --color-gray-200: #e5e5e5;
     --color-gray-300: #d4d4d4;
     --color-gray-400: #a3a3a3;
-    --color-gray-500: #737373;
+    --color-gray-500: #a8a8a8; /* was #737373, about 4:1 on the dark background, under the 4.5:1 minimum for small text */
     --color-gray-600: #525252;
     --color-gray-700: #404040;
     --color-gray-800: #262626;
@@ -2634,5 +2634,25 @@ a {
         display: inline-flex;
         align-items: center;
         min-height: 48px;
+    }
+}
+
+/* ===== Accessibility (review 2 Dec 2026) ===== */
+/* Visible keyboard focus on links and buttons */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Respect the reduced motion setting: stop the client marquee and the rolling badge */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .marquee-track,
+    .featured-logo-track {
+        animation: none;
     }
 }
