@@ -243,13 +243,14 @@ a {
     justify-content: space-between;
     width: calc(87.5vw - 15px);
     max-width: 100%;
-    height: 2.649vw;
+    /* Floored at the 1440px value so the header never shrinks below it on laptops and tablets */
+    height: max(38px, 2.649vw);
 }
 
 /* Logo width: 6.875vw = 176px @2560vp, 132px @1920vp */
 .logo {
     display: flex;
-    width: 6.875vw;
+    width: max(99px, 6.875vw);
     flex-shrink: 0;
 }
 
@@ -264,7 +265,7 @@ a {
 .nav {
     display: none;
     align-items: center;
-    gap: 1.875vw;
+    gap: max(27px, 1.875vw);
     /* 48px @2560vp (1440p): 48 ÷ 2560 = 1.875vw */
 }
 
@@ -330,7 +331,7 @@ a {
 .nav-link {
     font-family: "DM Sans", Arial, sans-serif;
     font-weight: 400;
-    font-size: 1vw;
+    font-size: max(14px, 1vw);
     line-height: 1.625;
     color: var(--color-gray-400);
     text-decoration: none;
@@ -450,18 +451,19 @@ a {
    Circle inset from pill edges = (2.649vw - 2.25vw)/2 = 0.1995vw per side */
 .header-inner .btn {
     font-family: "DM Sans", Arial, sans-serif;
-    font-size: 1vw;
+    /* Pill sizes are floored at their 1440px values: vw-only sizing shrank them to 9-10px text below 1440px */
+    font-size: max(14px, 1vw);
     font-weight: 400;
     line-height: 1.625;
     color: rgb(17, 17, 19);
     background: #ffffff;
     /* padding: vertical matches circle inset, right matches circle inset,
        left provides remaining space to hit 8.538vw total width */
-    padding: 0.1995vw 0.1995vw 0.1995vw 1.1vw;
+    padding: max(3px, 0.1995vw) max(3px, 0.1995vw) max(3px, 0.1995vw) max(16px, 1.1vw);
     margin: 0;
     border: 0px none rgb(255, 255, 255);
     border-radius: 999px;
-    gap: 0.7vw;
+    gap: max(10px, 0.7vw);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -469,8 +471,8 @@ a {
     z-index: auto;
     overflow: hidden;
     opacity: 1;
-    width: 8.538vw;
-    height: 2.649vw;
+    width: max(123px, 8.538vw);
+    height: max(38px, 2.649vw);
     box-sizing: border-box;
     transition: background 0.3s ease;
 }
@@ -478,8 +480,8 @@ a {
 /* Circle: 2.25vw = 57.59px @2560vp, 43.2px @1920vp */
 .header-inner .btn .btn-icon-box {
     background: rgb(17, 17, 19);
-    width: 2.25vw;
-    height: 2.25vw;
+    width: max(32px, 2.25vw);
+    height: max(32px, 2.25vw);
     border-radius: 100%;
     overflow: hidden;
     flex-shrink: 0;
@@ -488,8 +490,8 @@ a {
 /* Arrow icons inside header circle: ~1vw = 25.6px @2560vp */
 .header-inner .btn .btn-icon,
 .header-inner .btn .btn-icon-hover {
-    width: 1vw;
-    height: 1vw;
+    width: max(14px, 1vw);
+    height: max(14px, 1vw);
 }
 
 /* Text wrap height = line-height in em to keep the text-roll animation correct */
@@ -630,17 +632,18 @@ a {
     display: inline-flex;
     align-items: center;
     font-family: "DM Sans", Arial, sans-serif;
-    font-size: 1vw;
+    /* Pill sizes are floored at their 1440px values: vw-only sizing shrank them to 9-10px text below 1440px */
+    font-size: max(14px, 1vw);
     font-weight: 400;
     line-height: 1.625;
     color: rgb(17, 17, 19);
     background: #ffffff;
-    padding: 0.1995vw 0.1995vw 0.1995vw 1.1vw;
+    padding: max(3px, 0.1995vw) max(3px, 0.1995vw) max(3px, 0.1995vw) max(16px, 1.1vw);
     border: 0px none rgb(255, 255, 255);
     border-radius: 999px;
-    gap: 0.7vw;
-    width: 8.538vw;
-    height: 2.649vw;
+    gap: max(10px, 0.7vw);
+    width: max(123px, 8.538vw);
+    height: max(38px, 2.649vw);
     box-sizing: border-box;
     justify-content: space-between;
     position: relative;
@@ -650,7 +653,7 @@ a {
 
 .cta-section .btn-arrow {
     width: fit-content;
-    padding-right: 0.1995vw;
+    padding-right: max(3px, 0.1995vw);
 }
 
 
@@ -658,8 +661,8 @@ a {
 .cta-section .btn-arrow .btn-icon-box,
 .social-connect-copy .btn-arrow .btn-icon-box {
     background: rgb(17, 17, 19);
-    width: 2.25vw;
-    height: 2.25vw;
+    width: max(32px, 2.25vw);
+    height: max(32px, 2.25vw);
     border-radius: 100%;
     overflow: hidden;
     flex-shrink: 0;
@@ -671,8 +674,8 @@ a {
 .cta-section .btn-arrow .btn-icon-hover,
 .social-connect-copy .btn-arrow .btn-icon,
 .social-connect-copy .btn-arrow .btn-icon-hover {
-    width: 1vw;
-    height: 1vw;
+    width: max(14px, 1vw);
+    height: max(14px, 1vw);
 }
 
 .hero-cta .btn-arrow .btn-text-wrap,
@@ -1807,18 +1810,19 @@ a {
     display: inline-flex;
     align-items: center;
     font-family: "DM Sans", Arial, sans-serif;
-    font-size: 1vw;
+    /* Pill sizes are floored at their 1440px values: vw-only sizing shrank them to 9-10px text below 1440px */
+    font-size: max(14px, 1vw);
     font-weight: 400;
     line-height: 1.625;
     color: rgb(17, 17, 19);
     background: #ffffff;
     /* Circle on LEFT: right pad is large, left pad is the 0.1995vw inset */
-    padding: 0.1995vw 1.1vw 0.1995vw 0.1995vw;
+    padding: max(3px, 0.1995vw) max(16px, 1.1vw) max(3px, 0.1995vw) max(3px, 0.1995vw);
     border: 0px none rgb(255, 255, 255);
     border-radius: 999px;
-    gap: 0.7vw;
-    width: 8.538vw;
-    height: 2.649vw;
+    gap: max(10px, 0.7vw);
+    width: max(123px, 8.538vw);
+    height: max(38px, 2.649vw);
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
@@ -1829,8 +1833,8 @@ a {
 /* Circle: 2.25vw = 57.59px @2560vp */
 .btn-back .btn-icon-box {
     background: rgb(17, 17, 19);
-    width: 2.25vw;
-    height: 2.25vw;
+    width: max(32px, 2.25vw);
+    height: max(32px, 2.25vw);
     border-radius: 100%;
     overflow: hidden;
     display: flex;
@@ -1844,8 +1848,8 @@ a {
 .btn-back .btn-icon,
 .btn-back .btn-icon-hover {
     position: absolute;
-    width: 1vw;
-    height: 1vw;
+    width: max(14px, 1vw);
+    height: max(14px, 1vw);
     object-fit: contain;
     transition: none;
 }
