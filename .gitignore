@@ -14,3 +14,6 @@ Thumbs.db
 
 # Old/unused files
 kestrl.png
+
+# Vite build output (the site publishes the repo root, never dist; review 17 Dec 2026, R2)
+dist/
