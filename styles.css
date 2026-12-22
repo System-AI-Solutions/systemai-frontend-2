@@ -2746,3 +2746,12 @@ button:focus-visible {
     text-align: left;
     align-items: flex-start;
 }
+
+/* The booking button's words are longer than "Let's talk", so these pills
+   grow to fit their label instead of cutting it off. */
+.header-inner .btn,
+.hero-cta .btn-arrow,
+.social-connect-copy .btn-arrow {
+    width: fit-content;
+    max-width: 100%;
+}
