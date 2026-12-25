@@ -582,6 +582,8 @@ a {
     .hero-title {
         font-size: var(--font-size-5xl);
         letter-spacing: -0.05em;
+        /* Centred over the centred sub line and buttons */
+        text-align: center;
     }
 }
 
