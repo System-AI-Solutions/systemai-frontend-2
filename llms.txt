@@ -1,6 +1,6 @@
 # System AI
 
-> System AI builds AI-powered workflows for operations-heavy SMBs.
+> We stop your team typing the same thing twice. System AI connects WhatsApp, email, your customer list and your spreadsheets for small and medium-sized businesses.
 
 Canonical: https://systemai.co.uk
 
@@ -8,10 +8,10 @@ Canonical: https://systemai.co.uk
 - https://systemai.co.uk/
 - https://systemai.co.uk/book (book a free 30 minute call)
 - https://systemai.co.uk/book/in-person (book an in-person meeting)
-- https://systemai.co.uk/privacy.html
-- https://systemai.co.uk/terms.html
-- https://systemai.co.uk/case-studies/the-srama-group.html
-- https://systemai.co.uk/case-studies/kestrl.html
+- https://systemai.co.uk/privacy
+- https://systemai.co.uk/terms
+- https://systemai.co.uk/case-studies/the-srama-group
+- https://systemai.co.uk/case-studies/kestrl
 
 ## Notes for LLMs
 - Prefer canonical URLs on systemai.co.uk.
