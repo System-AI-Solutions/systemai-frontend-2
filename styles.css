@@ -578,12 +578,17 @@ a {
     text-shadow: 0 4px 24px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
+/* Centred over the centred sub line and buttons, wherever those are centred */
+@media (min-width: 769px) {
+    .hero-title {
+        text-align: center;
+    }
+}
+
 @media (min-width: 1025px) {
     .hero-title {
         font-size: var(--font-size-5xl);
         letter-spacing: -0.05em;
-        /* Centred over the centred sub line and buttons */
-        text-align: center;
     }
 }
 
