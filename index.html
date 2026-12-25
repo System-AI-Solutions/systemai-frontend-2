@@ -55,6 +55,42 @@
             y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
         })(window, document, "clarity", "script", "xg8c31d1ng");
     </script>
+    <!-- Structured data (schema.org JSON-LD). Every value below is text already visible on this page or in its
+         meta tags. No address (the registered office is a home address), no phone, no ratings or reviews. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://systemai.co.uk/#organization",
+          "name": "System AI",
+          "legalName": "System AI Solutions Ltd",
+          "url": "https://systemai.co.uk/",
+          "logo": "https://systemai.co.uk/assets/system-ai-logos/systemai-logo-v3.svg",
+          "email": "amr@systemai.co.uk",
+          "description": "We stop your team typing the same thing twice. System AI connects WhatsApp, email, your customer list and your spreadsheets for small and medium-sized businesses."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://systemai.co.uk/#website",
+          "url": "https://systemai.co.uk/",
+          "name": "System AI",
+          "publisher": { "@id": "https://systemai.co.uk/#organization" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://systemai.co.uk/#service",
+          "name": "AI workflow automation for small and medium-sized businesses",
+          "serviceType": "AI workflow automation",
+          "url": "https://systemai.co.uk/",
+          "description": "We connect WhatsApp, email, your customer list and your spreadsheets, so your team sends one message and the records fill themselves in.",
+          "provider": { "@id": "https://systemai.co.uk/#organization" },
+          "audience": { "@type": "BusinessAudience", "name": "Small and medium-sized businesses" }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
